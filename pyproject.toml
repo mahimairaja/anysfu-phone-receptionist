@@ -1,0 +1,16 @@
+[project]
+name = "anysfu-phone-receptionist"
+version = "0.1.0"
+description = "A phone receptionist for a small clinic that answers, helps and transfers to a person, on Daily with livekit-any-sfu"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-any-sfu[daily]==0.4.0",
+    "livekit-agents==1.9.2",
+    "livekit-plugins-openai==1.9.2",
+    "livekit-plugins-silero==1.9.2",
+    "python-dotenv==1.2.4",
+]
+
+[tool.uv]
+package = false
