@@ -1,4 +1,4 @@
-"""A phone receptionist for a small clinic, on Daily, with livekit-any-sfu.
+"""A phone receptionist for a small clinic, on Daily, with ShipVoice.
 
 It answers calls to your Twilio number, answers questions from business.py, takes a message
 for a callback, and transfers the caller to a person when they ask or when it can't help.
@@ -24,7 +24,7 @@ from livekit.agents import (
     get_job_context,
 )
 from livekit.plugins import openai, silero
-from livekit_any_sfu.transports import daily
+from shipvoice.anysfu.transports import daily
 
 import business
 

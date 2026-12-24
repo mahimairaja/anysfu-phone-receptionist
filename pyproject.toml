@@ -1,11 +1,11 @@
 [project]
 name = "anysfu-phone-receptionist"
 version = "0.1.0"
-description = "A phone receptionist for a small clinic that answers, helps and transfers to a person, on Daily with livekit-any-sfu"
+description = "A phone receptionist for a small clinic that answers, helps and transfers to a person, on Daily with ShipVoice"
 license = "Apache-2.0"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "livekit-any-sfu[daily]==0.4.0",
+    "shipvoice[daily]==0.8.0",
     "livekit-agents==1.9.2",
     "livekit-plugins-openai==1.9.2",
     "livekit-plugins-silero==1.9.2",
