@@ -5,9 +5,9 @@ questions about hours, prices and parking, transfers the caller to the front des
 ask for a person, and takes a message when no one can pick up.
 
 It is a [LiveKit Agents](https://github.com/livekit/agents) voice agent running on
-[Daily](https://www.daily.co) through [livekit-any-sfu](https://github.com/shipvoicekit/livekit-any-sfu).
+[Daily](https://www.daily.co) through [ShipVoice](https://github.com/shipvoicekit/shipvoice).
 The phone number is a Twilio number. Built from the
-[phone receptionist idea](https://anysfu.shipvoice.dev/ideas/phone-receptionist/).
+[phone receptionist idea](https://docs.shipvoice.dev/ideas#phone-receptionist).
 
 ## Demo
 
@@ -31,7 +31,7 @@ To make it your business, edit [`business.py`](business.py).
 ## How it works
 
 - `agent.py` is a normal LiveKit agent: `AgentServer`, `AgentSession`, OpenAI STT, LLM and
-  TTS, Silero VAD. The last line, `daily.run_app(server)`, is the only livekit-any-sfu part.
+  TTS, Silero VAD. The last line, `daily.run_app(server)`, is the only ShipVoice part.
 - Each phone call gets its own Daily room and its own agent job.
 - Transfer uses LiveKit's own `transfer_sip_participant`. On Daily it moves the Twilio call
   to `TRANSFER_TO`.
